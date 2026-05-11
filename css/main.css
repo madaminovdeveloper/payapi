@@ -1,0 +1,323 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+nav .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 0px;
+    font-family: "Public Sans", sans-serif;
+}
+
+nav .container ul {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    font-weight: 700;
+    font-size: 15px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    color: #36536B;
+
+}
+
+.nav--btn {
+    background-color: #BA4270;
+    font-weight: 700;
+    font-size: 13px;
+    line-height: 100%;
+    color: #FBFCFE;
+    padding: 15px 20px;
+    border-radius: 50px;
+    border: none;
+    
+
+
+}
+
+.hero .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.hero .heroinfo {
+    font-weight: 400;
+    font-size: 40px;
+    line-height: 72px;
+    width: 596px;
+    color: #36536B;
+    height: 300px;
+    font-family: non;
+}
+
+/* main */
+.section1 .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.section1 .maininfo h1 {
+    width: 445px;
+    margin-bottom: 20px;
+    font-weight: 400;
+    font-size: 48px;
+    line-height: 56px;
+    font-family: "DM Serif Display", serif;
+    color: #36536B;
+
+
+}
+
+.section1 .maininfo p {
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 28px;
+    letter-spacing: 0px;
+    width: 445px;
+
+    font-family: "Public Sans", sans-serif;
+    color: #6C8294;
+    height: 150px;
+}
+
+body {
+    background-color: #ebeff7;
+}
+
+.sectionTwo .cards {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 100px;
+    text-align: center;
+    font-family: "Public Sans", sans-serif;
+}
+
+.section2 .box h3 {
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 25px;
+    text-align: center;
+    color: #36536B;
+    margin-top: 20px;
+}
+
+.footer {
+    background-color: #1B262F;
+    padding: 40px 0px;
+}
+
+.footer .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.footer .info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 70px;
+
+}
+
+.footer ul {
+    display: flex;
+    gap: 60px;
+    color: #FBFCFE;
+    font-family: "Public Sans", sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+    line-height: 100%;
+    letter-spacing: 0px;
+
+}
+
+.logo {
+    display: flex;
+    gap: 10px;
+}
+.menu{
+    display: none;
+}
+
+@media (max-width:768px) {
+
+    .hero .container {
+        display: flex;
+        flex-direction: column-reverse;
+        text-align: center;
+        align-items: center;
+    }
+
+
+    .section1 .container {
+        display: block;
+        text-align: center;
+        justify-content: none;
+        align-items: center;
+
+    }
+
+    .section1 .maininfo {
+        width: 500px;
+        margin: 0 auto;
+
+
+
+
+    }
+
+    .section1 .maininfo p {
+        width: 473px;
+        text-align: center;
+        font-family: Public Sans;
+font-weight: 400;
+font-size: 15px;
+leading-trim: NONE;
+line-height: 28px;
+letter-spacing: 0px;
+text-align: center;
+
+
+    }
+
+    .hero .heroinfo h1 {
+        width: 573px;
+        height: 122px;
+        font-family: DM Serif Display;
+font-weight: 400;
+font-size: 48px;
+leading-trim: NONE;
+line-height: 56px;
+letter-spacing: -0.37px;
+text-align: center;
+
+
+
+    }
+    nav{
+        padding: 0px 10px;
+    }
+    footer{
+        padding: 30px 20px
+    }
+}
+
+@media (max-width:480px){
+.menu{
+    display: inline;
+    padding: 20px;
+}
+.information{
+    display: none;
+}
+.hero .heroinfo h1{
+font-family: DM Serif Display;
+font-weight: 400;
+font-size: 32px;
+leading-trim: NONE;
+line-height: 36px;
+letter-spacing: -0.25px;
+text-align: center;
+}
+.hero .heroimg img{
+    width: 228px;
+height: 240;
+top: 110px;
+left: 124px;
+opacity: 1;
+
+}
+.section1 .container{
+    display: block;
+
+}
+.section1 img{
+    width: 458px;
+height: 209;
+top: 584px;
+left: 24px;
+angle: 0 deg;
+opacity: 1;
+border-radius: 8px;
+
+}
+
+.section1 .maininfo{
+width: 628px;
+top: 841px;
+opacity: 1;
+padding: 10px;
+
+
+}
+
+.section1 .maininfo p{
+font-weight: 400;
+font-size: 15px;        
+line-height: 28px;
+letter-spacing: 0px;
+text-align: center;
+width: 435px;
+height: 112px;
+
+}
+
+.sectionTwo .cards{
+    display: block;
+    flex-wrap: wrap;
+}
+.sectionTwo .cards .box{
+    margin: 200px 0px;
+}
+
+.footer .container{
+    display: block;
+    flex-wrap: wrap;
+    text-align: center;
+
+}
+.footer .container ul{
+    padding: 50px 200px;
+    display: block;
+    text-align: center;
+    
+}
+.li1{
+    margin-bottom: 40px;
+}
+.li2{
+    margin-bottom: 40px;
+}
+.li3{
+    margin-bottom: 40px;
+}
+.footer .container .imgs{
+    text-align: center;
+}
+.footer .container .logo{
+margin: 0 auto;
+margin: -10px 156px;
+gap: 30px;
+}
+}
